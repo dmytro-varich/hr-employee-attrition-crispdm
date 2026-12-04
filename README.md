@@ -1,5 +1,5 @@
 # OZ_Semester_Assignment
 
-- main_en
+- code
 - html report
 - readme
